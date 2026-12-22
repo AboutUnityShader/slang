@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`697045f1b4f7d0977c69fd5b67089d735fff428d`](https://github.com/shader-slang/slang/commit/697045f1b4f7d0977c69fd5b67089d735fff428d)。
+- 当前基于正式发布版 v2026.24.2，对应提交为 [`b657bfa7263315a1e9da6777027cfa59f603987e`](https://github.com/shader-slang/slang/commit/b657bfa7263315a1e9da6777027cfa59f603987e)。
+
+----
+
 <!--
 SPDX-FileCopyrightText: The Khronos Group, Inc.
 SPDX-License-Identifier: CC-BY-4.0
